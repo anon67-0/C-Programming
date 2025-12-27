@@ -1,0 +1,48 @@
+**Beginner Projects (10)** 🟢
+
+1. **Color Changing Part** - Part changes color every second
+2. **Touch Door** - Door opens when touched, closes after 3 seconds
+3. **Coin Collector** - Collect coins, add to leaderboard (you just made this! ✅)
+4. **Kill Brick** - Part that kills player on touch
+5. **Teleporter** - Step on pad, teleport to another location
+6. **Speed Pad** - Walk on it, get speed boost for 5 seconds
+7. **Checkpoint System** - Touch checkpoints, respawn there when you die
+8. **Simple Obby** - 10 stages with a finish line that gives a winner badge
+9. **Clicker Game** - Click button, earn points, buy upgrades
+10. **Tycoon Buttons** - Buy buttons that spawn objects
+
+---
+
+**Beginner-Intermediate (Bridge Projects - 8)** 🟡
+
+11. **Shop GUI** - Buy items with coins, deduct from leaderboard
+12. **Health Regeneration** - Player health regenerates over time
+13. **Round System** - Timer counts down, intermission, game loop
+14. **Team Selector** - GUI to pick red or blue team
+15. **Proximity Prompt System** - Press E to interact with objects
+16. **Simple Inventory** - Store tools in a table, equip/unequip
+17. **NPC Dialog** - Click NPC, shows dialog GUI with multiple responses
+18. **Daily Rewards** - Login each day, get increasing rewards
+
+---
+
+**Intermediate Projects (10)** 🟠
+
+19. **DataStore Saving** - Save player coins/stats permanently
+20. **Combat System** - Sword that deals damage, health bars
+21. **Admin Commands** - Chat commands like :kill, :tp, :fly
+22. **Gun System** - Raycast shooting with ammo and reloading
+23. **Boss Fight** - NPC with AI that attacks players, has health bar
+24. **Crafting System** - Combine items to create new ones
+25. **Pet System** - Pets follow player, can be equipped/unequipped
+26. **Upgrade Shop** - Buy permanent stat upgrades (speed, jump, damage)
+27. **Wave Survival** - Enemies spawn in waves, get harder each round
+28. **Minigame Lobby** - Multiple minigames, vote system, teleport to games
+
+---
+
+**Your current level:** You're at project #3, ready for #4-10! 
+
+**My suggestion:** Do 4, 5, 6 next (they're quick and fun), then try the obby or clicker game. After that, learn basic GUI and jump to the bridge projects! 🚀
+
+Want me to explain any of these in detail?
